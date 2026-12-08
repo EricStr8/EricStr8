@@ -1,15 +1,24 @@
 # Eric Strate
 
-**Founder & AI Search Strategist | AEO Agency | SEO + AEO for WordPress**
+**Founder & AI Search Strategist | Agentic Search Optimization (ASO), AEO & Technical SEO | WordPress**
 
 San Diego, California · Serving businesses across the United States
 
 I'm Eric Strate, founder of [Eric Strate](https://ericstrate.com/), a founder-led Answer Engine Optimization (AEO) agency. I work directly with businesses to improve how they are discovered, understood, and evaluated across traditional search and AI-assisted search.
 
-My approach combines **SEO, AEO, and Generative Engine Optimization (GEO)** in one managed WordPress strategy. Strong technical SEO, clear answers, credible evidence, and useful commercial pages work together.
+I combine technical SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) in my WordPress work. I also build tools that turn AI search research into practical website improvements.
+
+## Featured project: [Free ASO Checker](https://ericstrate.com/aso-checker/)
+
+I built and launched the Free ASO Checker to answer a practical question: Can an AI assistant find enough information on a page to understand the offer and identify a next step?
+
+Powered by **Strate Shopper**, my proprietary scanner, the checker evaluates one public page at a time on WordPress, Shopify, or other websites. It reports evidence of what the business offers, how to contact it, and where to buy when a purchase path applies.
+
+[Try the Free ASO Checker](https://ericstrate.com/aso-checker/) with a product or service page.
 
 ## What I focus on
 
+- **Agentic Search Optimization:** Evaluating whether public pages give AI assistants clear offer details, contact options, and purchase paths where applicable.
 - **AI search visibility:** Researching how businesses appear in answers from ChatGPT, Google AI search experiences, and other AI discovery platforms.
 - **SEO + AEO together:** Improving crawlability, indexing, content architecture, structured data, and answer clarity rather than treating SEO and AEO as separate silos.
 - **Buyer-intent questions:** Making service pages useful to people comparing providers, services, pricing, and next steps.
